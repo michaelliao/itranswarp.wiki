@@ -1,4 +1,1 @@
-
-***
-
-&copy;2019 iTranswarp
+&copy;2019 iTranswarp [Open Source](https://github.com/michaelliao/itranswarp) [Author](https://github.com/michaelliao)
